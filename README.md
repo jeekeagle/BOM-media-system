@@ -31,7 +31,7 @@ BOM 介质是一套面向经济管理类虚拟教学实验的标准化介质生�
     cd 02-standard-media
     python -m venv .venv
     .venv/Scripts/activate              # Windows PowerShell 使用 .venv\Scripts\Activate.ps1
-    pip install -e teaching-media
+    pip install fastapi httpx uvicorn
     python -m uvicorn demo_server:app --host 127.0.0.1 --port 8787 --app-dir product-site
 
 只演示模板生成时设置环境变量：
@@ -112,6 +112,21 @@ BOM 介质是一套面向经济管理类虚拟教学实验的标准化介质生�
 ## 已验证范围
 
 迁移源码最近一次非浏览器测试结果为 16 passed、1 skipped；运行态检查覆盖主页、介质智能体介绍页、介质工作台、理论入口、样式资源和公开演示生成。浏览器用例因当前运行环境未安装 Playwright 而跳过，正式上线前仍需在目标环境执行浏览器验收。
+
+## 已知限制
+
+- 当前公开站只开放课前体系化介质生成；学生过程化介质需要登录、授权与教师复核后才能开放。
+- 数字人输出是模拟结果，不是真实受访者数据；理论内容与模型输出需要学科专家审核。
+- 迁移包不包含历史数据库、教师私有资料、运行凭据和验收截图。目标平台需单独设计数据迁移、租户隔离与备份策略。
+- 浏览器自动化用例依赖 Playwright；本次干净包验收执行了非浏览器测试。
+
+## GitHub 迁移交付
+
+- 正式仓库：[BOM-media-system](https://github.com/jeekeagle/BOM-media-system)
+- 源码分支：origin/main；迁移 ZIP：TRANSFER/yxl-three-modules-migration-20261216.zip 及 Release 附件。
+- 仓库名为 BOM-media-system，对应中文项目名“BOM-介质”。GitHub 将中文仓库名规范化，正式地址以此英文名为准。
+- 完整源码、测试、样例、迁移说明和锁文件均在仓库中；ZIP 便于快速交付到其他环境，但不替代版本控制。
+- 接收方应阅读 MIGRATION_NOTES.md，并在目标环境中重新执行安装、权限、真实模型和浏览器验收。
 
 ## 相关文档
 
