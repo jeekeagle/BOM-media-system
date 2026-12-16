@@ -1,0 +1,66 @@
+{
+  "mode": "single_theory",
+  "scenario": "试点场景",
+  "analyses": [
+    {
+      "theory_id": "theory.01",
+      "applicability": "适用但需确认",
+      "mechanism": [
+        "流畅性影响判断"
+      ],
+      "evidence_gaps": [
+        "缺真实数据"
+      ],
+      "boundaries": [
+        "不能推断因果"
+      ],
+      "competing_explanations": [
+        "熟悉度"
+      ],
+      "testable_hypotheses": [
+        "操控字体可观测理解差异"
+      ]
+    }
+  ],
+  "synthesis": "这只是分析假设。",
+  "reasoning_basis": "llm_structured_analysis",
+  "disclaimer": "模型生成的分析需结合可靠来源与真实证据核验；理论目录目前为未审核登记，不得视为实证结论或专业决策替代。",
+  "summary": "这只是分析假设。",
+  "recommendations": [
+    {
+      "theory": {
+        "id": "theory.01",
+        "name": "加工流畅性理论"
+      },
+      "analysis": {
+        "theory_id": "theory.01",
+        "applicability": "适用但需确认",
+        "mechanism": [
+          "流畅性影响判断"
+        ],
+        "evidence_gaps": [
+          "缺真实数据"
+        ],
+        "boundaries": [
+          "不能推断因果"
+        ],
+        "competing_explanations": [
+          "熟悉度"
+        ],
+        "testable_hypotheses": [
+          "操控字体可观测理解差异"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "theory.01",
+      "name": "加工流畅性理论"
+    }
+  ],
+  "basis": {
+    "type": "llm_structured_analysis",
+    "llm_used": true
+  }
+}

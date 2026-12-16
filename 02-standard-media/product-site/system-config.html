@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4F7FA">
+  <meta name="description" content="营小理市场营销理论智能体平台系统配置">
+  <title>系统配置｜营小理</title>
+  <link rel="stylesheet" href="./styles.css?v=8">
+  <link rel="stylesheet" href="./system-config.css?v=3">
+  <script src="./system-config.js?v=3" defer></script>
+</head>
+<body class="config-page">
+  <a class="skip-link" href="#main">跳转到正文</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="/" aria-label="营小理首页"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>营小理</a>
+      <nav class="config-nav"><a href="/theory-lab">理论实验台</a><span>系统配置</span></nav>
+      <a class="header-cta" href="/theory-lab">返回实验台 <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+  <main id="main" class="config-shell">
+    <section class="config-intro">
+      <p class="config-eyebrow">PLATFORM CONTROL</p>
+      <h1>市场营销智能体<br><span>系统配置</span></h1>
+      <p>管理理论目录、分析能力与模型连接。更改会应用到后端服务。</p>
+    </section>
+    <section class="login-panel glass-panel" id="login-panel">
+      <div><span class="section-kicker">管理员验证</span><h2>连接配置服务</h2><p>输入管理员访问口令。口令仅保存在本页面会话中。</p></div>
+      <form id="login-form"><button class="button" type="submit">加载系统配置 <span aria-hidden="true">→</span></button><p class="form-message" id="login-message" role="status"></p></form>
+    </section>
+    <div id="config-app" hidden>
+      <section class="status-strip" aria-label="系统状态">
+        <article class="status-card glass-panel"><span class="status-label">理论目录</span><strong id="catalog-count">—</strong><span id="catalog-state">读取中</span></article>
+        <article class="status-card glass-panel"><span class="status-label">理论提示词</span><strong id="prompt-count">—</strong><span id="prompt-state">读取中</span></article>
+        <article class="status-card glass-panel"><span class="status-label">模型执行</span><strong id="model-state">—</strong><span id="model-name">读取中</span></article>
+        <article class="status-card glass-panel"><span class="status-label">数字人群模拟</span><strong id="population-state">—</strong><span id="population-note">读取中</span></article>
+        <article class="status-card glass-panel"><span class="status-label">教学介质适配器</span><strong id="media-state">—</strong><span id="media-note">读取中</span></article>
+      </section>
+      <nav class="config-tabs" aria-label="配置分类">
+        <button type="button" class="config-tab is-active" data-tab="theories">理论配置</button>
+        <button type="button" class="config-tab" data-tab="functions">功能配置</button>
+        <button type="button" class="config-tab" data-tab="model">模型服务</button>
+        <button type="button" class="config-tab" data-tab="agents">智能体版本</button>
+      </nav>
+      <div class="save-bar"><span id="save-message" role="status">配置尚未更改</span><button class="button" id="save-config" type="button">保存系统配置 <span aria-hidden="true">→</span></button></div>
+      <section class="config-section is-visible" id="tab-theories">
+        <div class="section-heading"><div><span class="section-kicker">THEORY CATALOG</span><h2>理论目录</h2><p>启用的理论可供公开实验台调用和自动组合。请在「智能体版本」中编辑并发布提示词。</p></div><div class="section-controls"><label class="search-field"><span class="sr-only">搜索理论</span><input id="theory-search" type="search" placeholder="搜索理论名称或分类"></label><button class="quiet-button" id="select-all" type="button">全部启用</button></div></div>
+        <div class="theory-toolbar"><span id="theory-selection">正在载入理论</span><span id="prompt-integrity">提示词完整性检查中</span></div>
+        <div class="theory-list" id="theory-list"></div>
+      </section>
+      <section class="config-section" id="tab-functions">
+        <div class="section-heading"><div><span class="section-kicker">PLATFORM CAPABILITIES</span><h2>功能配置</h2><p>控制访客和集成平台可调用的服务能力。</p></div></div>
+        <div class="feature-list glass-panel">
+          <label class="feature-row"><span><b>单理论分析</b><small>允许选择一个理论，对营销问题进行深入分析。</small></span><input type="checkbox" data-feature="single_analysis" class="switch"></label>
+          <label class="feature-row"><span><b>多理论综合分析</b><small>自动选择多个已启用理论，生成综合分析。</small></span><input type="checkbox" data-feature="multi_theory_analysis" class="switch"></label>
+          <label class="feature-row"><span><b>策略协调与研究衔接</b><small>开放理论讨论、结构化策略确认和数字人群研究工作流。</small></span><input type="checkbox" data-feature="digital_population_bridge" class="switch"></label>
+          <label class="feature-row feature-limit"><span><b>自动分析理论数量</b><small>每次自动调度的理论数，上限 5 个。</small></span><input id="auto-limit" type="number" min="1" max="5" value="5"></label>
+        </div>
+      </section>
+      <section class="config-section" id="tab-model">
+        <div class="section-heading"><div><span class="section-kicker">INFERENCE PROVIDER</span><h2>模型服务</h2><p>密钥仅用于当前服务进程。配置文件只保存模型地址与名称，不保存密钥。</p></div><span class="model-badge" id="key-status">密钥状态读取中</span></div>
+        <form id="model-form" class="model-form glass-panel">
+          <label>兼容接口地址<input id="provider-url" type="url" maxlength="300" readonly><small>接口地址与密钥由部署环境管理，此处只修改模型名称。</small></label>
+          <label>模型名称<input id="provider-model" type="text" maxlength="120" placeholder="模型名称" required></label>
+          <label>API 密钥<input id="provider-key" type="password" maxlength="1000" autocomplete="new-password" readonly placeholder="由部署环境安全注入"><small>密钥不通过浏览器修改或传输。</small></label>
+          <div class="form-actions"><button class="button" type="submit">保存模型设置</button><button class="quiet-button" id="test-provider" type="button">测试模型连接</button><span id="model-message" class="form-message" role="status"></span></div>
+        </form>
+      </section>
+      <section class="config-section" id="tab-agents">
+        <div class="section-heading"><div><span class="section-kicker">AGENT VERSION CONTROL</span><h2>智能体内容与版本</h2><p>66 个理论智能体及调度、候选评估、报告生成流程智能体。草稿不会影响运行；发布后新请求使用新版本，历史版本可恢复为新草稿。</p></div></div>
+        <div class="agent-editor glass-panel">
+          <label>选择智能体<select id="agent-select"></select></label>
+          <div class="agent-version-bar"><span id="agent-version-state">载入中</span><label>历史版本<select id="agent-history"></select></label><button class="quiet-button" id="agent-restore" type="button">恢复为草稿</button></div>
+          <label>名称<input id="agent-name" maxlength="160"></label>
+          <label>理论内涵 / 职责<textarea id="agent-essence" rows="3" maxlength="12000"></textarea></label>
+          <label>知识内容<textarea id="agent-content" rows="7" maxlength="40000"></textarea></label>
+          <label>执行提示词<textarea id="agent-prompt" rows="10" maxlength="40000"></textarea></label>
+          <label>变更说明<input id="agent-note" maxlength="500" value="迭代调整"></label>
+          <div class="agent-actions"><span id="agent-message" role="status"></span><button class="quiet-button" id="agent-save" type="button">保存草稿</button><button class="button" id="agent-publish" type="button">发布版本 →</button></div>
+        </div>
+      </section>
+      <footer class="config-footer"><span>设置通过受保护的后端接口应用。</span><button id="sign-out" class="quiet-button" type="button">退出配置</button></footer>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+# Secrets and environment-specific configuration
+.env
+.env.*
+!.env.example
+
+# Runtime databases and generated exports
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+data/
+artifacts/*.zip
+artifacts/upload-*
+
+# Python and test caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / frontend dependencies and build outputs
+node_modules/
+dist/
+build/
+
+# Local previews, logs and screenshots
+.review/
+*.log
+*.png
+*.jpg
+*.jpeg
+*.webp.tmp
+test-results/
+playwright-report/
+
+# Local source and private material
+original-system/

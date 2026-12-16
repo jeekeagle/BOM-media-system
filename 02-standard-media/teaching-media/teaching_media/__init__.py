@@ -1,0 +1,1 @@
+"""Teaching media platform MVP."""

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9f0f6">
+  <meta name="description" content="数字人群模拟智能体。从研究需求生成人群资产，按维度查看群体分布，并追溯到每位数字受访者的画像与模拟回答。">
+  <title>数字人群模拟智能体｜营小理</title>
+  <link rel="stylesheet" href="./site.css">
+  <script src="./site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳转到正文</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="http://127.0.0.1:8787/#top" aria-label="营小理官网">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>营小理
+      </a>
+      <nav aria-label="主要导航">
+        <a href="#explore">人群点阵</a>
+        <a href="#workflow">研究流程</a>
+        <a href="#case">营销案例</a>
+      </nav>
+      <a class="button button-primary nav-enter" href="http://127.0.0.1:5001/populations">进入系统 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap intro">
+        <h1 id="title">数字人群<span>模拟智能体</span></h1>
+        <p>从一句研究需求生成可复用的人群，<br class="intro-break">从群体分布追溯到每一位数字受访者的回答。</p>
+        <a class="button button-glass" href="#explore">探索人群点阵 <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <div class="wrap exhibition" id="explore">
+        <div class="exhibit-head">
+          <div class="exhibit-title">
+            <h2>模拟个体</h2>
+            <span class="sample-label">内置合成样本</span>
+          </div>
+          <label class="control scene-control">研究场景
+            <select id="scene" disabled>
+              <option value="">全部营销案例</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="exhibit-body">
+          <div class="matrix-area">
+            <div class="matrix-head">
+              <fieldset class="dimensions" id="dimensions" disabled>
+                <legend class="sr-only">点阵着色维度</legend>
+                <label><input type="radio" name="dimension" value="case" checked><span>营销案例</span></label>
+                <label><input type="radio" name="dimension" value="gender"><span>性别</span></label>
+                <label><input type="radio" name="dimension" value="age"><span>年龄段</span></label>
+                <label><input type="radio" name="dimension" value="city_tier"><span>城市层级</span></label>
+                <label><input type="radio" name="dimension" value="marketing_preference" disabled><span>消费偏好</span></label>
+              </fieldset>
+              <span class="matrix-count" id="count" aria-live="polite">500 人</span>
+            </div>
+            <div class="plot">
+              <div class="matrix" id="matrix" role="group" aria-label="模拟个体点阵"></div>
+              <p class="matrix-status" id="matrix-status" role="status" hidden></p>
+              <noscript><p class="matrix-status">启用 JavaScript 后可浏览点阵。</p></noscript>
+            </div>
+            <ul class="legend" id="legend" aria-label="维度分布"></ul>
+          </div>
+
+          <aside class="inspector" aria-label="所选个体">
+            <div class="inspector-content">
+              <div class="profile" aria-live="polite" aria-atomic="true">
+                <div class="profile-top">
+                  <span class="person-mark" id="person-mark" aria-hidden="true">周</span>
+                  <div>
+                    <p class="profile-case" id="profile-case">知识工具订阅定价</p>
+                    <h3 id="person-name">周嘉宁</h3>
+                  </div>
+                </div>
+                <p class="profile-attrs" id="person-attrs">女 · 25–34岁 · 企业职员</p>
+                <p class="profile-pref" id="person-pref">29 元月付</p>
+                <blockquote id="person-quote">我可以接受按月付，但取消入口藏得深、导出还要另加钱，我就不会开通。</blockquote>
+              </div>
+              <div class="inspector-actions">
+                <button class="detail-link" id="open-profile" type="button" aria-haspopup="dialog" disabled>查看完整画像与答卷 <span aria-hidden="true">↗</span></button>
+                <div class="profile-nav" role="group" aria-label="切换个体">
+                  <button id="previous-person" type="button" aria-label="上一位" title="上一位" disabled><span aria-hidden="true">‹</span></button>
+                  <button id="next-person" type="button" aria-label="下一位" title="下一位" disabled><span aria-hidden="true">›</span></button>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="band workflow" id="workflow" aria-labelledby="workflow-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="workflow-title">从研究需求到人群资产</h2>
+          <p>描述想研究的人群，确认智能体给出的分布后，<br class="intro-break">就可以生成样本并用于下一次研究。</p>
+        </div>
+        <ol class="workflow-steps">
+          <li>
+            <div class="step-art step-input" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <h3>智能研究人群</h3>
+            <p>输入目标对象和研究情境，智能体给出建议维度、分布及个体生成方案。</p>
+          </li>
+          <li>
+            <div class="step-art step-cluster" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <h3>服务端生成人群</h3>
+            <p>确认规模后，由服务端生成样本。完成后可在人群资产列表中查看和复用。</p>
+          </li>
+          <li>
+            <div class="step-art step-history" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h3>用生命史解释偏好</h3>
+            <p>结合内置年代事件和个体经历，形成信念、价值取向和决策参照，让偏好有上下文。</p>
+          </li>
+          <li>
+            <div class="step-art step-report" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <h3>模拟作答与分组比较</h3>
+            <p>复用同一人群开展问卷模拟，对比各组的选择、量表和开放题理由，并回看原始答卷。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band case-band" id="case" aria-labelledby="case-title">
+      <div class="wrap case-layout">
+        <div class="case-intro">
+          <h2 id="case-title">四个营销案例</h2>
+          <p>从订阅定价到渠道转化，每个案例内置 125 位数字受访者和 4 道问卷题。</p>
+          <div class="case-list" id="case-list" role="group" aria-label="选择营销案例">
+            <button type="button" data-case="subscription" aria-pressed="true" disabled>知识工具订阅定价 <span aria-hidden="true">↗</span></button>
+            <button type="button" data-case="loyalty" aria-pressed="false" disabled>连锁咖啡品牌复购 <span aria-hidden="true">↗</span></button>
+            <button type="button" data-case="trial" aria-pressed="false" disabled>低糖气泡茶新品试购 <span aria-hidden="true">↗</span></button>
+            <button type="button" data-case="channel" aria-pressed="false" disabled>扫地机器人渠道转化 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <div class="case-report" aria-labelledby="case-question">
+          <div class="report-meta"><span>模拟问卷 · 单选题</span><span id="case-size">125 人</span></div>
+          <h3 id="case-question">如果付费版支持跨端同步和资料导出，你更可能选哪种方案？</h3>
+          <ul class="report-bars" id="case-bars" aria-label="选项分布"></ul>
+          <a class="detail-link" id="case-explore" href="#explore">在点阵中查看这个人群 <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+      <div class="wrap"><p class="sample-note">示例数据由系统合成，适用于问卷预试、营销假设演练和课堂实验。市场判断仍需真实调研验证。</p></div>
+    </section>
+
+    <section class="band launch" aria-labelledby="launch-title">
+      <div class="wrap launch-inner">
+        <div><h2 id="launch-title">开始研究你的人群</h2><p>从目标对象出发，生成一组可以反复使用的数字受访者。</p></div>
+        <a class="button button-primary" href="http://127.0.0.1:5001/populations">进入系统 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="http://127.0.0.1:8787/#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>营小理</a>
+      <a class="back-top" href="#top" aria-label="返回顶部">↑</a>
+    </div>
+  </footer>
+
+  <dialog id="person-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top">
+      <div><p class="profile-case" id="dialog-case"></p><h2 id="dialog-title"></h2></div>
+      <form method="dialog"><button class="close-dialog" aria-label="关闭画像" autofocus><span aria-hidden="true">×</span></button></form>
+    </div>
+    <h3>个体属性</h3>
+    <dl class="attribute-list" id="dialog-attributes"></dl>
+    <h3>模拟答卷</h3>
+    <dl class="answers" id="dialog-answers"></dl>
+    <section id="dialog-history" aria-labelledby="history-title" hidden>
+      <h3 id="history-title">生命史与认知</h3>
+      <ol class="timeline" id="dialog-timeline"></ol>
+      <p id="dialog-belief"></p>
+    </section>
+  </dialog>
+</body>
+</html>

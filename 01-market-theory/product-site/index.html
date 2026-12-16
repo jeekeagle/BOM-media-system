@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fa">
+  <meta name="description" content="营小理市场营销虚拟教学实验平台，把理论、决策实践与证据复盘连接成一次完整课堂体验。">
+  <title>营小理｜智能体驱动的虚拟教学实验</title>
+  <link rel="stylesheet" href="./styles.css?v=10">
+  <script src="./site.js?v=8" defer></script>
+  <script src="./vendor/gsap.min.js" defer></script>
+  <script src="./vendor/ScrollTrigger.min.js" defer></script>
+</head>
+<body id="top" class="product-home">
+  <a class="skip-link" href="#main">跳转到正文</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="营小理首页"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>营小理</a>
+      <button class="menu-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="主要导航">
+        <a href="#capabilities">实验能力</a>
+        <a href="#experiment">虚拟实验</a>
+        <a href="#agents">智能体应用</a>
+        <a href="#teaching">教学设计</a>
+        <a class="mobile-media-link" href="/media-agent">介质智能体</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-cta header-media-link" href="/media-agent">介质智能体 <span aria-hidden="true">↗</span></a>
+        <a class="header-cta" href="http://127.0.0.1:5001/populations">进入人群系统 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-stage"><img class="hero-image" src="./experiment-hero.webp" alt="" width="980" height="590"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy"><h1 id="hero-title">营小理</h1><p>智能体驱动的虚拟教学实验</p><a class="button" href="#experiment">体验定价实验 <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <section class="section innovation-section" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="container">
+        <h2 class="display" id="capabilities-title">实验能力</h2>
+        <article class="feature feature-people">
+          <div class="feature-copy"><h3>数字人群模拟</h3><p>在同一个教学情境中配置不同客户群体，比较他们面对价格与权益时的选择，并查看模拟结果的来源和条件。</p><a class="text-link workbench-link" href="http://127.0.0.1:8788/">访问数字人群模拟智能体 <span aria-hidden="true">↗</span></a><button class="detail-button" type="button" data-detail="people" aria-label="查看数字人群模拟详情"></button></div>
+          <div class="cohorts" aria-label="数字人群模拟示意">
+            <figure class="cohort"><div class="dot-field dot-field-majority" aria-hidden="true"></div><figcaption class="cohort-caption"><span>预算敏感组</span><strong>75<small>%</small></strong></figcaption></figure>
+            <figure class="cohort"><div class="dot-field" aria-hidden="true"></div><figcaption class="cohort-caption"><span>保障偏好组</span><strong>60<small>%</small></strong></figcaption></figure>
+            <figcaption>同一情境 · 两组客户 · 比较选择</figcaption>
+          </div>
+        </article>
+        <div class="feature-pair">
+          <article class="feature"><div class="feature-art theory-art" aria-label="理论解释分支示意图"><div class="tree"><div class="tree-root">为什么愿意多付 ¥20？</div><div class="tree-branches" aria-hidden="true"><i></i><i></i></div><div class="tree-leaves"><div>价格敏感度</div><div>服务感知价值</div></div></div></div><div class="feature-copy"><h3>理论专家扮演</h3><p>从营销理论出发，给出竞争性解释、适用条件和复测假设，让理论与刚才的观察对话。</p><button class="detail-button" type="button" data-detail="theory" aria-label="查看理论专家扮演详情"></button></div></article>
+          <article class="feature"><div class="feature-art media-art" aria-label="教学介质示意"><div class="paper-stack"><div class="paper paper-back">理论证据卡<i></i><i></i><i></i><i></i></div><div class="paper paper-middle">迁移测试题<i></i><i></i><i></i><i></i></div><div class="paper paper-front">任务简报<i></i><i></i><i></i><i></i></div></div></div><div class="feature-copy"><h3>成套教学介质</h3><p>围绕目标与课堂节点，生成任务简报、理论卡、决策单、测试和复盘页，并留下来源与版本。</p><button class="detail-button" type="button" data-detail="media" aria-label="查看成套教学介质详情"></button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experiment-section" id="experiment" aria-labelledby="experiment-title">
+      <div class="container experiment-layout">
+        <div class="experiment-intro"><h2 class="display" id="experiment-title">新品套餐<br><span>定价实验</span></h2><ol class="experiment-steps" aria-label="实验进度"><li aria-current="step">首次判断</li><li>观察反馈</li><li>设计复测</li></ol></div>
+        <div class="experiment-body">
+          <section class="experiment-panel" id="decision-panel" aria-labelledby="decision-title">
+            <h3 id="decision-title" tabindex="-1">你优先推荐哪个套餐？</h3>
+            <p class="prompt-copy" id="decision-note">阅读客户分组与价格线索，作出第一次判断。</p>
+            <form id="decision-form">
+              <fieldset class="option-grid"><legend class="visually-hidden">选择套餐</legend>
+                <label class="experiment-option"><input type="radio" name="plan" value="basic"><span class="option-body"><strong>基础版</strong><span class="plan-price">¥69<small>/月</small></span><span>核心功能，适合价格敏感客户</span></span></label>
+                <label class="experiment-option"><input type="radio" name="plan" value="support"><span class="option-body"><strong>支持版</strong><span class="plan-price">¥89<small>/月</small></span><span>核心功能与人工支持，适合重视服务保障的客户</span></span></label>
+              </fieldset><div class="experiment-actions"><button class="button" type="submit">提交判断 <span aria-hidden="true">→</span></button></div>
+            </form>
+          </section>
+          <section class="experiment-panel" id="feedback-panel" aria-labelledby="feedback-title" hidden>
+            <h3 id="feedback-title" tabindex="-1">先预测，再看两组选择</h3>
+            <p class="prompt-copy">同一套套餐，两组客户。价格敏感组选择基础版 15 / 20，保障偏好组选择基础版 8 / 20。你原本的选择说明了什么？</p>
+            <div class="feedback-chart"><div class="stacked-bar" aria-label="价格敏感组选择基础版 75%，保障偏好组选择基础版 40%"><span style="width:75%"></span><span style="width:25%"></span></div><div class="chart-legend"><span><i></i>价格敏感组 · 基础版 75%</span><span><i></i>保障偏好组 · 基础版 40%</span></div></div>
+            <p class="expert-note" id="decision-note-feedback">模拟数据用于比较和筛选假设，不代表真实购买结果。</p>
+            <div class="experiment-actions"><button class="button" id="start-retest" type="button">设计复测 <span aria-hidden="true">→</span></button></div>
+          </section>
+          <section class="experiment-panel" id="retest-panel" aria-labelledby="retest-title" hidden>
+            <h3 id="retest-title" tabindex="-1">怎样才算一次可解释的复测？</h3>
+            <p class="prompt-copy">你要验证“人工支持是否影响选择”。选择一组比较条件。</p>
+            <form id="retest-form"><fieldset class="option-grid"><legend class="visually-hidden">选择复测方式</legend>
+              <label class="experiment-option"><input type="radio" name="comparison" value="controlled"><span class="option-body"><strong>同价，仅改变支持</strong><span>两版都设为 69 元，支持版只增加人工服务。</span></span></label>
+              <label class="experiment-option"><input type="radio" name="comparison" value="mixed"><span class="option-body"><strong>降价，同时增加支持</strong><span>支持版降价到 69 元，并增加人工服务。</span></span></label>
+            </fieldset><div class="experiment-actions"><button class="button" type="submit">检查复测设计 <span aria-hidden="true">→</span></button></div></form>
+            <section class="experiment-result" id="retest-result" data-outcome="" hidden><h4 id="result-title" tabindex="-1"></h4><p id="result-detail"></p><div class="result-actions"><button class="text-link" id="edit-retest" type="button">修改选择</button><button class="text-link" id="reset-experiment" type="button">重新开始</button></div></section>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section agents-section" id="agents" aria-labelledby="agents-title">
+      <div class="container"><h2 class="display" id="agents-title">智能体应用</h2>
+        <div class="role-tabs" role="tablist" aria-label="智能体在课堂中的角色">
+          <button type="button" role="tab" id="role-design" aria-controls="panel-design" aria-selected="true">设计与生产</button>
+          <button type="button" role="tab" id="role-situation" aria-controls="panel-situation" aria-selected="false" tabindex="-1">情境参与</button>
+          <button type="button" role="tab" id="role-theory" aria-controls="panel-theory" aria-selected="false" tabindex="-1">理论与方法</button>
+          <button type="button" role="tab" id="role-support" aria-controls="panel-support" aria-selected="false" tabindex="-1">助教与支架</button>
+          <button type="button" role="tab" id="role-review" aria-controls="panel-review" aria-selected="false" tabindex="-1">评价与复盘</button>
+        </div>
+        <div class="role-content">
+          <div class="role-panel" role="tabpanel" id="panel-design" aria-labelledby="role-design"><h3>把教学设计变成课堂材料</h3><p>围绕目标生成定价简报、决策记录、迁移任务和复盘页。教师审阅后选择实际使用的介质，并形成课堂发布版本。</p><p>材料与目标、情境和课堂节点保持关联，避免每件资源各自讲述。</p></div>
+          <div class="role-panel" role="tabpanel" id="panel-situation" aria-labelledby="role-situation" hidden><h3>让不同客户在情境中回应</h3><p>数字人群按教师配置的预算、保障和价格线索参与模拟。学生比较分组结果，而不是只读一个标准答案。</p><p>模拟结果必须与真实受访者证据区分。</p></div>
+          <div class="role-panel" role="tabpanel" id="panel-theory" aria-labelledby="role-theory" hidden><h3>用理论解释观察到的差异</h3><p>理论专家提供竞争解释、适用条件和可复测的预测。学生需要说出哪项证据支持自己的判断，哪些数据还不能证明因果。</p><p>理论不是答案库，而是形成解释和检验假设的方法。</p></div>
+          <div class="role-panel" role="tabpanel" id="panel-support" aria-labelledby="role-support" hidden><h3>在需要时给下一步，而不是泄题</h3><p>练习阶段可以根据学生的缺口提供证据指引。独立测试作答时不开放个人提示，提交后按规则释放反馈。</p><p>求助、答题和反馈释放都保留在宿主测评流程中。</p></div>
+          <div class="role-panel" role="tabpanel" id="panel-review" aria-labelledby="role-review" hidden><h3>对照初判、结果与证据</h3><p>复盘引导学生指出初始假设、实践观察、修订理由与下一次验证。教师看到的是学习证据，不只是一个选择结果。</p><p>成绩、身份和班级权限仍由教学平台管理。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section teaching-section" id="teaching" aria-labelledby="teaching-title">
+      <div class="container"><h2 class="display" id="teaching-title">教学设计</h2>
+        <ol class="teaching-flow"><li><h3>准备</h3><p>理解情境、角色、目标与证据边界。</p></li><li><h3>实践</h3><p>作出选择，引用客户与价格信息。</p></li><li><h3>独立迁移</h3><p>在新情境中提出判断与验证方案。</p></li><li><h3>复盘</h3><p>对照初判和反馈，说明修订依据。</p></li></ol>
+        <details class="disclosure" open><summary>评价依据</summary><dl><div><dt>过程证据</dt><dd>选择、依据、复测条件和修订说明。</dd></div><div><dt>迁移证据</dt><dd>学生能否在新情境中保持判断的一致性。</dd></div><div><dt>证据边界</dt><dd>模拟数据用于预试假设；真实售价与因果效应需要外部验证。</dd></div></dl></details>
+        <details class="disclosure"><summary>标准介质生成能力</summary><p>介质智能体可将备课输入生成任务简报、决策记录单、理论证据卡、独立测试和复盘页，统一使用 HTML 交付。<a class="text-link workbench-link" href="/media-agent">了解介质智能体 <span aria-hidden="true">↗</span></a></p></details>
+      </div>
+    </section>
+
+    <section class="section theory-lab-section" aria-labelledby="theory-lab-title">
+      <div class="container theory-lab-layout"><div class="theory-lab-intro"><p class="theory-lab-kicker">理论实验台</p><h2 class="display" id="theory-lab-title">从一个情境出发，<span>找到解释它的理论。</span></h2><p>输入教学或研究情境，查看理论如何被检索、组合成解释与验证建议。</p><ul class="theory-lab-points"><li>选择理论线索或交给系统路由</li><li>查看解释、边界与复测建议</li><li>保留理论来源和组合依据</li></ul><a class="button" href="/theory-lab">打开理论实验台 <span aria-hidden="true">↗</span></a></div>
+        <div class="theory-lab-preview" aria-label="理论实验台示意"><div class="theory-preview-top"><span>THEORY ANALYSIS</span><span>情境路由</span></div><p class="theory-preview-question">为什么客户愿意为同样的核心功能多付 20 元？</p><div class="theory-preview-routing"><span>相关视角</span><b>2</b></div><div class="theory-preview-list"><span>感知价值</span><span>价格敏感度</span><span>服务品质</span></div><div class="theory-preview-report"><strong>形成可检验的解释</strong><span>固定价格，比较服务权益变化下的选择。</span></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#top"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>营小理</a><a class="back-to-top" href="#top" aria-label="返回顶部">↑</a></div></footer>
+
+  <dialog class="detail-dialog" id="detail-dialog"><div class="dialog-inner"><button class="dialog-close" type="button" aria-label="关闭详情"></button><h2 id="detail-title"></h2><dl class="detail-points" id="detail-points"></dl></div></dialog>
+</body>
+</html>

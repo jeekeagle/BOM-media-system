@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数字人群工作台</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./population.css">
+  <script defer src="./population.js"></script>
+</head>
+<body>
+<main class="population-shell">
+  <nav><a href="./">市场营销工作台</a><a href="/docs">接口文档</a></nav>
+  <header><h1>数字人群</h1><span>合成研究样本</span></header>
+  <div class="population-layout">
+    <section aria-labelledby="task-heading">
+      <h2 id="task-heading">人群任务</h2>
+      <form id="population-form">
+        <label>任务类型<select name="kind" class="settings-input">
+          <option value="generate">按需求生成</option>
+          <option value="import">导入原平台人群</option>
+        </select></label>
+        <fieldset id="generate-fields">
+          <label>人群名称<input class="settings-input" name="name" maxlength="120" required></label>
+          <label>研究需求<textarea class="settings-input" name="demand" rows="4" maxlength="6000" required></textarea></label>
+          <div class="number-fields">
+            <label>生成规模<input class="settings-input" type="number" name="total_size" min="1" max="5000" value="100" required></label>
+            <label>生命史数量<input class="settings-input" type="number" name="life_story_count" min="0" max="10" value="0" required></label>
+          </div>
+        </fieldset>
+        <fieldset id="import-fields" hidden disabled>
+          <label>来源人群 ID<input class="settings-input" name="source_population_id" maxlength="36" required></label>
+        </fieldset>
+        <div class="number-fields">
+          <label>样本上限<input class="settings-input" type="number" name="panel_size" min="1" max="200" value="100" required></label>
+          <label>抽样种子<input class="settings-input" type="number" name="seed" min="0" max="4294967295" value="42" required></label>
+        </div>
+        <label>分层维度键<input class="settings-input" name="segment_by" maxlength="500" placeholder="可选"></label>
+        <button class="primary-button" type="submit">提交任务</button>
+      </form>
+    </section>
+    <section aria-labelledby="result-heading">
+      <h2 id="result-heading">任务与质量</h2>
+      <form id="lookup-form">
+        <label for="lookup-id">人群任务 ID</label>
+        <div class="lookup-row"><input class="settings-input" id="lookup-id" maxlength="64" required><button class="outline-button">查询</button></div>
+      </form>
+      <p id="population-status" role="status">等待任务</p>
+      <div id="population-result"></div>
+      <section id="study-section" hidden aria-labelledby="study-heading">
+        <h2 id="study-heading">模拟研究</h2>
+        <form id="study-form">
+          <div class="number-fields">
+            <label>研究类型<select name="mode" class="settings-input">
+              <option value="survey">问卷预试</option>
+              <option value="interview">质性访谈</option>
+              <option value="comparison">定价比较</option>
+              <option value="strategy">营销方案比较</option>
+            </select></label>
+            <label>执行引擎<select name="engine" class="settings-input"></select></label>
+          </div>
+          <label>研究标题<input class="settings-input" name="title" maxlength="200" required></label>
+          <label>场景与目标<textarea class="settings-input" name="scenario" rows="2" maxlength="6000" required></textarea></label>
+          <fieldset id="survey-fields">
+            <label>量表题（1 到 5 分）<input class="settings-input" name="scale_prompt" maxlength="1000" required></label>
+          </fieldset>
+          <fieldset id="pricing-fields" hidden disabled>
+            <div class="number-fields">
+              <label>方案 A 月费（元）<input class="settings-input" name="price_a" type="number" min="0" max="10000000" step="0.01" required></label>
+              <label>方案 B 月费（元）<input class="settings-input" name="price_b" type="number" min="0" max="10000000" step="0.01" required></label>
+            </div>
+          </fieldset>
+          <fieldset id="strategy-fields" hidden disabled>
+            <label>方案 A<textarea class="settings-input" name="strategy_a" rows="2" maxlength="6000" required></textarea></label>
+            <label>方案 B<textarea class="settings-input" name="strategy_b" rows="2" maxlength="6000" required></textarea></label>
+          </fieldset>
+          <label>开放问题<textarea class="settings-input" name="open_prompt" rows="2" maxlength="1000" required></textarea></label>
+          <div class="study-actions"><button class="outline-button">执行预检</button><button type="button" class="primary-button" id="study-run" hidden>确认运行</button></div>
+        </form>
+        <p id="study-status" role="status"></p>
+        <div id="study-result"></div>
+        <div id="study-growth" hidden>
+          <button class="outline-button" type="button" id="record-exposure">记录本轮经历</button>
+          <p id="growth-status" role="status"></p>
+        </div>
+      </section>
+    </section>
+  </div>
+</main>
+<script defer src="./population-study.js"></script>
+</body>
+</html>

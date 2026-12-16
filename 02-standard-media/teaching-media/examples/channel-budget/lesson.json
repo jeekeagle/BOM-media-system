@@ -1,0 +1,101 @@
+{
+  "title": "营销渠道预算分配与增量验证",
+  "goals": [
+    {
+      "id": "budget",
+      "description": "能在固定预算下说明渠道间的分配取舍，结合单位成本、客户质量和预算约束提出判断。"
+    },
+    {
+      "id": "validation",
+      "description": "能区分归因记录和增量效果，并设计有明确对照、固定条件与成功指标的验证。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "constraints",
+      "title": "模拟案例与约束",
+      "excerpt": "你负责新品试投放。下一轮预算总计6万元，搜索与内容渠道各至少1万元。团队关注通过资格审核的线索，而不是点击量；渠道历史数据只能作为提出假设的依据。"
+    },
+    {
+      "id": "pilot",
+      "title": "两渠道试投放台账",
+      "excerpt": "合成教学数据：搜索渠道支出2万元，按末次点击归因记录100条线索，其中40条通过资格审核；内容渠道支出2万元，记录160条线索，其中32条通过审核。两个渠道的受众构成不同，可能接触过两个渠道；并未随机分流。数据未提供下一轮扩量后的边际成本。"
+    },
+    {
+      "id": "transfer-pilot",
+      "title": "迁移案例：展会与邮件",
+      "excerpt": "合成教学数据：商业服务推广预算总计4万元，线下展会与邮件各至少0.5万元。历史上展会支出1.5万元，记录30次合格咨询；邮件支出1万元，记录25次合格咨询。历史记录未去除重复接触，两渠道的目标名单不同，邮件名单规模有限。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "initial-allocation",
+      "stage": "prepare",
+      "title": "记录第一版预算",
+      "design": "只读预算约束，先分配6万元并写出两条分配假设；提交初始判断后再查看台账。",
+      "goal_ids": [
+        "budget"
+      ],
+      "source_ids": [
+        "constraints"
+      ]
+    },
+    {
+      "id": "pilot-review",
+      "stage": "practice",
+      "title": "用台账修订预算",
+      "design": "先比较合格线索口径下的单位成本，再修订预算。解释受众差异、重复接触和扩量未知如何影响判断。需要时打开理论与证据卡。",
+      "goal_ids": [
+        "budget",
+        "validation"
+      ],
+      "source_ids": [
+        "constraints",
+        "pilot"
+      ]
+    },
+    {
+      "id": "allocation-check",
+      "stage": "test",
+      "title": "形成性练习：预算与验证",
+      "design": "提交两渠道分配、使用的台账数据、对照组与试验组的差异、保持一致的条件及成功指标。收到提示后可先修订。",
+      "goal_ids": [
+        "budget",
+        "validation"
+      ],
+      "source_ids": [
+        "constraints",
+        "pilot"
+      ],
+      "test_mode": "formative",
+      "allow_hints": true
+    },
+    {
+      "id": "event-email-transfer",
+      "stage": "test",
+      "title": "独立迁移：展会与邮件",
+      "design": "在新情境中提交预算方案和一项可执行的验证，列出所用证据、名单约束以及当前不能下的结论。",
+      "goal_ids": [
+        "budget",
+        "validation"
+      ],
+      "source_ids": [
+        "transfer-pilot"
+      ],
+      "test_mode": "independent"
+    },
+    {
+      "id": "investment-review",
+      "stage": "close",
+      "title": "复盘这次预算调整",
+      "design": "对照首轮分配与修订：哪条证据改变了分配，哪些假设尚未验证，下一轮要看什么指标才继续加投？",
+      "goal_ids": [
+        "budget",
+        "validation"
+      ],
+      "source_ids": [
+        "pilot"
+      ]
+    }
+  ]
+}

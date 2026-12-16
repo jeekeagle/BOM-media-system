@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f8"><meta name="description" content="市场营销专家智能体 · 场景驱动的理论分析工作台">
+  <title>知行 · 市场营销专家平台</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#workspace" aria-label="知行首页"><span class="brand-mark"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M7 25.5 15.5 8l5 10L25 9l5 16.5H7Z"/><path d="M11 25.5h14"/></svg></span><span><b>知行</b><small>MARKETING INTELLIGENCE</small></span></a>
+    <div class="workspace-switch"><span class="ws-icon">知</span><span><b>营销理论实验室</b><small>个人工作空间</small></span><span class="chevron">⌄</span></div>
+    <div class="nav-label">工作台</div>
+    <nav class="main-nav" aria-label="主导航">
+      <a class="nav-item active" href="#workspace"><span class="nav-icon">⌂</span>专家工作台</a>
+      <a class="nav-item" href="#library"><span class="nav-icon">▤</span>理论知识库 <span class="nav-count" id="theory-count">—</span></a>
+      <a class="nav-item" href="#projects"><span class="nav-icon">◷</span>分析项目</a>
+      <a class="nav-item" href="./strategy.html"><span class="nav-icon">↗</span>参考价策略实验</a>
+    </nav>
+    <div class="nav-label platform-label">支撑平台</div>
+    <a class="platform-link" href="./population.html"><span class="platform-icon crowd">人</span><span><b>数字人群模拟</b><small id="crowd-status">检查连接中</small></span><i class="status-dot" id="crowd-dot"></i></a>
+    <div class="platform-link"><span class="platform-icon edu">课</span><span><b>教学介质生成</b><small id="media-status">待配置 · 尚未接入</small></span><i class="status-dot pending" id="media-dot"></i></div>
+    <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">✳</span><b>从真实问题开始</b><p>描述你观察到的营销现象，让理论帮助你找到解释与验证路径。</p><a href="#workspace">开始一次分析 <span>→</span></a></div><button class="profile"><span class="avatar">研</span><span><b>研究工作区</b><small>本地体验</small></span><span class="more">···</span></button></div>
+  </aside>
+  <main class="main-area" id="workspace">
+    <header class="topbar"><button class="mobile-menu" id="mobile-menu" aria-label="打开导航">☰</button><div class="breadcrumbs">工作台 <span>/</span> <b>专家分析</b></div><div class="top-actions"><span class="connection-pill" id="connection-pill"><i></i>连接检测中</span><button class="icon-button" id="settings-open" aria-label="接口设置" title="接口设置">⚙</button><button class="avatar top-avatar" title="研究工作区">研</button></div></header>
+    <div class="content">
+      <section class="welcome-row"><div><div class="eyebrow"><span class="spark">✳</span> MARKETING THEORY STUDIO <span class="today" id="today"></span></div><h1>让理论，从真实问题中生长。</h1><p class="welcome-sub">从一个营销场景出发，发现值得调用的理论，组合视角，并形成可验证的行动。</p></div><button class="quiet-button" id="new-analysis"><span>＋</span> 新建分析</button></section>
+      <section class="platform-strip" aria-label="平台状态">
+        <div class="strip-lead"><span class="strip-symbol">↗</span><span><b>协同支撑平台</b><small>专家理论分析 · 数字人群模拟 · 教学介质生成</small></span></div>
+        <div class="strip-item"><span class="mini-mark mint">人</span><span><b>数字人群模拟</b><small id="strip-crowd">连接检测中</small></span><span class="tiny-dot" id="strip-crowd-dot"></span></div>
+        <span class="strip-divider"></span>
+        <div class="strip-item"><span class="mini-mark lavender">课</span><span><b>教学介质生成</b><small id="strip-media-status">待配置</small></span><span class="tiny-dot muted" id="strip-media-dot"></span></div>
+        <button class="strip-info" title="查看平台配置">ⓘ</button>
+      </section>
+      <div class="dashboard-grid">
+        <section class="panel scenario-panel" aria-labelledby="scenario-title">
+          <div class="panel-heading"><div><div class="step-label"><span>01</span> START WITH A SCENARIO</div><h2 id="scenario-title">描述你的营销场景</h2></div><span class="heading-mark">✳</span></div>
+          <p class="panel-intro">描述你想弄清的营销问题。可自动调度五个理论，也可在下方选择单个理论讨论。</p>
+          <label class="field-label" for="scenario">场景与观察 <span>必填</span></label>
+          <textarea id="scenario" rows="5" placeholder="例如：新品试销期间，消费者普遍认为产品有吸引力，但实际购买率低于预期。我想理解价格感知、风险顾虑和购买意向之间的关系……"></textarea>
+          <div class="textarea-meta"><span>提供背景、目标人群和已观察到的现象，分析会更聚焦。</span><span id="char-count">0 / 1200</span></div>
+          <div class="field-row"><div class="field-group"><label class="field-label" for="goal">我希望解决</label><select id="goal"><option value="explain">解释现象与机制</option><option value="diagnose">诊断营销问题</option><option value="design_experiment">设计调研 / 实验</option><option value="compare">比较策略方案</option></select></div><div class="field-group"><label class="field-label" for="audience">分析深度</label><select id="audience"><option value="standard">实践应用</option><option value="student">教学学习</option><option value="researcher">学术研究</option></select></div></div>
+          <div class="scenario-footer"><button class="text-button" id="clear-scenario">清空内容</button><button class="primary-button" id="analyze"><span>✳</span> 自动调度 5 个理论 <span class="button-arrow">→</span></button></div>
+        </section>
+        <section class="panel library-panel" id="library" aria-labelledby="library-title">
+          <div class="panel-heading library-heading"><div><div class="step-label"><span>02</span> THEORY EXPLORER</div><h2 id="library-title">发现相关理论</h2></div><button class="round-action" id="refresh-theories" title="重新载入理论">↻</button></div>
+          <div class="library-toolbar"><label class="search-box"><span>⌕</span><input id="theory-search" type="search" placeholder="搜索理论名称、关键词…" aria-label="搜索理论"><kbd>⌘ K</kbd></label><button class="filter-button" id="filter-toggle"><span>☷</span> 筛选 <span class="filter-count" id="filter-count"></span></button></div>
+          <div class="filter-row" id="filter-row"><button class="filter-chip selected" data-category="all">全部领域</button><button class="filter-chip" data-category="consumer">消费者</button><button class="filter-chip" data-category="brand">品牌与价值</button><button class="filter-chip" data-category="strategy">战略与市场</button><button class="filter-chip" data-category="communication">传播与影响</button></div>
+          <div class="theory-toolbar"><span id="theory-summary">正在读取理论库…</span><button class="sort-button" id="sort-button">推荐排序⌄</button></div>
+          <div class="theory-list" id="theory-list" aria-live="polite"><div class="loading-state"><span class="loader"></span>正在连接理论服务</div></div>
+          <div class="library-footer"><span id="selection-summary">已选择 <b>0</b> 个理论</span><button class="text-button" id="clear-selection">清除选择</button></div>
+        </section>
+      </div>
+      <section class="panel combination-panel"><div class="combination-copy"><div class="step-label"><span>03</span> THEORY DISCUSSION</div><h2>与理论智能体讨论</h2><p>选择一个理论单独分析，或选择多个理论整合观点。系统会列出各自机制、证据缺口与适用边界。</p></div><div class="combo-visual"><div class="orbit orbit-a"><span>消费者</span></div><div class="orbit orbit-b"><span>价值判断</span></div><div class="orbit orbit-c"><span>营销情境</span></div><div class="orbit-center">✳</div></div><div class="combo-action"><div class="selected-chips" id="selected-chips"><span class="empty-chip">选择一个或多个理论</span></div><button class="outline-button" id="combine-button" disabled>分析已选理论 <span>→</span></button></div></section>
+      <section class="lower-grid">
+        <section class="panel report-panel" id="report-section"><div class="panel-heading"><div><div class="step-label"><span>04</span> ANALYSIS REPORT</div><h2>分析报告</h2></div><span class="report-state" id="report-state"><i></i> 尚未开始</span></div><div id="report-content" class="report-content"><div class="report-empty"><div class="empty-art"><span>✳</span><i></i><i></i><i></i></div><b>你的分析结果将在这里呈现</b><p>提交场景后，将展示理论机制、适用边界与后续验证建议。</p></div></div></section>
+        <section class="panel project-panel" id="projects"><div class="panel-heading"><div><div class="step-label"><span>05</span> PROJECT PULSE</div><h2>项目状态</h2></div><button class="more-button" id="project-refresh">↻</button></div><div class="project-summary"><div><small>当前工作区</small><h3>场景分析项目</h3></div><span class="project-badge" id="project-badge">待开始</span></div><div class="progress-track"><span id="project-progress"></span></div><div class="project-steps"><div class="project-step done"><span>✓</span><div><b>工作台已就绪</b><small>理论与支撑平台状态可查看</small></div></div><div class="project-step" id="project-step-analysis"><span>2</span><div><b>场景分析</b><small id="project-analysis-label">等待提交场景</small></div></div><div class="project-step" id="project-step-report"><span>3</span><div><b>结果复核</b><small>核对理论依据与适用边界</small></div></div></div><div class="project-note"><span>ⓘ</span> 分析结论用于启发与验证，不替代真实市场调查。</div></section>
+      </section>
+      <footer class="page-footer"><span>知行 · 市场营销专家平台</span><span>理论辅助决策，不替代专业判断</span><a href="/docs" target="_blank" rel="noopener">API 文档 ↗</a></footer>
+    </div>
+  </main>
+</div>
+<div class="toast-region" id="toast-region" aria-live="polite"></div>
+
+<dialog class="settings-dialog" id="simulation-dialog"><form method="dialog" id="simulation-form"><div class="dialog-head"><div><span class="step-label">SIMULATION DRAFT</span><h2>创建数字人研究草稿</h2></div><button class="icon-button" value="cancel" aria-label="关闭">×</button></div><p>只创建可复核的研究配置草稿，不会预检或启动模拟。请填入已发布的人群与问卷资产版本。</p><label class="field-label" for="sim-title">研究标题</label><input class="settings-input" id="sim-title" required maxlength="200" value="理论假设模拟预试"><label class="field-label" for="sim-population">人群资产引用 JSON</label><input class="settings-input" id="sim-population" required placeholder='{"id":"population_id","version":1}'><label class="field-label" for="sim-instrument">问卷/提纲资产引用 JSON</label><input class="settings-input" id="sim-instrument" required placeholder='{"id":"instrument_id","version":1}'><label class="field-label" for="sim-design">研究设计 JSON</label><textarea class="settings-input" id="sim-design" required rows="4" placeholder='{"allocations":[{"segment_id":"segment_id","target_n":10}]}'></textarea><div class="dialog-foot"><button class="outline-button" value="cancel">取消</button><button class="primary-button" id="create-simulation-draft" type="button">创建草稿 <span>→</span></button></div><div class="dialog-message" id="simulation-message" role="status"></div></form></dialog>
+<dialog class="settings-dialog" id="settings-dialog"><form method="dialog" id="settings-form"><div class="dialog-head"><div><span class="step-label">CONNECTION SETTINGS</span><h2>平台连接设置</h2></div><button class="icon-button" value="cancel" aria-label="关闭">×</button></div><p>API 地址和令牌仅保存在此浏览器。未配置的支撑平台会明确显示待配置。</p><label class="field-label" for="api-base">YXL API 基础地址</label><input class="settings-input" id="api-base" placeholder="http://127.0.0.1:8765" autocomplete="url"><label class="field-label" for="api-token">Bearer Token <span>可选</span></label><input class="settings-input" id="api-token" type="password" placeholder="仅在服务端启用了 YXL_API_TOKEN 时填写" autocomplete="off"><div class="dialog-foot"><button class="outline-button" id="test-connection" type="button">测试连接</button><button class="primary-button" id="save-settings" value="save">保存设置 <span>→</span></button></div><div class="dialog-message" id="settings-message" role="status"></div></form></dialog>
+<script src="./simulation.js" defer></script>
+<script src="./app.js" defer></script>
+</body>
+</html>

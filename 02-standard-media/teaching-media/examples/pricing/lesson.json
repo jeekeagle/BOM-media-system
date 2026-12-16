@@ -1,0 +1,19 @@
+{
+  "title": "新品套餐定价与复测",
+  "goals": [
+    {"id": "group-evidence", "description": "能引用带分组和样本量的证据解释套餐取舍，并区分观察与因果结论。"},
+    {"id": "controlled-test", "description": "能设计单变量对照，说明改变什么、保持什么、用什么指标检验。"}
+  ],
+  "sources": [
+    {"id": "market-brief", "title": "模拟访谈与成本约束", "excerpt": "你是新品订阅服务的定价负责人。基础套餐每月49元、48小时响应，预计每月服务成本35元；保障套餐每月69元、12小时响应，预计每月服务成本50元。售价须覆盖相应服务成本。模拟访谈中，预算敏感组更在意价格，保障偏好组更在意响应速度；访谈仅用于提出假设。"},
+    {"id": "comparison", "title": "首轮分组反馈", "excerpt": "合成教学数据：预算敏感组12人中有8人选择基础套餐；保障偏好组10人中有7人选择保障套餐。两款同时改变了价格与响应时间。这是小样本的方案选择，不是购买率，也不能说明是哪项条件造成差异。"},
+    {"id": "transfer-data", "title": "迁移情境：订阅工具定价", "excerpt": "另一款订阅工具面向入门用户与企业用户。合成数据：入门组15人中9人选甲（月费39元，工作日支持），企业组15人中10人选乙（月费59元，七天支持）。参与者只在两套组合间表达意向。"}
+  ],
+  "nodes": [
+    {"id": "prepare", "stage": "prepare", "title": "提交初始定价判断", "design": "只阅读访谈和成本资料。选择优先人群和计划推出的套餐，记录售价、响应时间、理由及预期。首次记录后再看分组反馈。", "goal_ids": ["group-evidence"], "source_ids": ["market-brief"]},
+    {"id": "practice", "stage": "practice", "title": "解释反馈并设计复测", "design": "回看初始记录，再读分组反馈。先自主解释取舍，需要时打开理论与证据卡。比较下一轮备选方案，写出改变项、固定项、分组观察指标和预期。", "goal_ids": ["group-evidence", "controlled-test"], "source_ids": ["market-brief", "comparison"]},
+    {"id": "formative", "stage": "test", "title": "形成性练习：检验修订方案", "design": "提交修订方案及理由，引用分组数据，写出用于复测的改变项、固定项和观察指标。若收到提示，先自行修订再提交。", "goal_ids": ["group-evidence", "controlled-test"], "source_ids": ["market-brief", "comparison"], "test_mode": "formative", "allow_hints": true},
+    {"id": "transfer", "stage": "test", "title": "独立迁移：订阅工具定价", "design": "依据新情境提交下一轮试验方案。写明观察到的证据、仍不确定的问题、比较的变量和固定项。", "goal_ids": ["group-evidence", "controlled-test"], "source_ids": ["transfer-data"], "test_mode": "independent"},
+    {"id": "close", "stage": "close", "title": "对照两轮决策", "design": "比较初始判断和修订方案：哪条证据改变了什么判断？保留了什么？若下一轮结果与预期相反，你会如何修订解释？", "goal_ids": ["group-evidence", "controlled-test"], "source_ids": ["comparison"]}
+  ]
+}

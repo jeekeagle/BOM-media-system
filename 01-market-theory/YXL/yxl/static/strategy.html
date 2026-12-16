@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9f0f8">
+  <title>参考价策略实验 · 营小理</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./strategy.css?v=2">
+  <script defer src="./strategy.js?v=2"></script>
+</head>
+<body>
+<main class="lab">
+  <header class="masthead">
+    <a id="back" href="./">← 返回工作台</a>
+    <h1>参考价策略实验</h1>
+    <div class="toolbar">
+      <button type="button" id="history-toggle" aria-controls="history" aria-expanded="false">读取策略</button>
+    </div>
+  </header>
+  <div id="history" class="glass history" hidden>
+    <form id="load">
+      <label for="strategy-id">策略 ID</label>
+      <div class="field-row">
+        <input id="strategy-id" list="recent-strategies" required maxlength="64" placeholder="粘贴策略 ID">
+        <datalist id="recent-strategies"></datalist>
+        <button type="submit">读取</button>
+      </div>
+    </form>
+  </div>
+  <nav aria-label="实验进度" class="progress">
+    <ol>
+      <li data-step="design" aria-current="step">设计策略</li>
+      <li data-step="preview">核对曝光</li>
+      <li data-step="simulation">运行模拟</li>
+      <li data-step="feedback">解读反馈</li>
+    </ol>
+  </nav>
+  <div class="workspace">
+    <section class="glass editor" aria-label="设计策略">
+      <div class="modes" id="modes" role="tablist" aria-label="策略输入方式">
+        <button type="button" id="mode-discuss" role="tab" aria-selected="true" aria-controls="discuss">理论讨论</button>
+        <button type="button" id="mode-import" role="tab" aria-selected="false" aria-controls="import" tabindex="-1">策略 JSON</button>
+      </div>
+      <form id="discuss" role="tabpanel" aria-labelledby="mode-discuss">
+        <label for="question">你想验证什么？</label>
+        <textarea id="question" required minlength="5" maxlength="2000" rows="3">同样每月付 69 元，额外展示 99 元的参考价会如何影响购买意向？</textarea>
+        <label for="theories">理论 ID</label>
+        <input id="theories" value="theory.10" required maxlength="100" aria-describedby="theories-help">
+        <p id="theories-help" class="help">theory.10 为锚定效应。最多 4 个，用逗号分隔。</p>
+        <button class="primary" type="submit">讨论并生成策略</button>
+        <button class="text-action" id="preset" type="button">载入预设策略</button>
+      </form>
+      <form id="import" role="tabpanel" aria-labelledby="mode-import" hidden>
+        <label for="strategy-json">策略 JSON（金额单位为分）</label>
+        <textarea id="strategy-json" required maxlength="8000" rows="10" spellcheck="false"></textarea>
+        <button class="primary" type="submit">校验并载入策略</button>
+      </form>
+      <p id="reply" class="reply" hidden></p>
+      <p id="status" role="status" aria-live="polite"></p>
+    </section>
+    <div class="experiment">
+      <section id="preview" class="glass preview" aria-labelledby="preview-title">
+        <header class="section-head">
+          <h2 id="preview-title">A/B 曝光预览</h2>
+          <span id="stage" class="stage">预设策略</span>
+        </header>
+        <p class="hypothesis"><strong>假设</strong> <span id="hypothesis">在实付价相同的情况下，展示更高的参考价会提升购买意向。</span></p>
+        <div id="exposure" class="exposure"></div>
+        <details id="version" class="version" hidden>
+          <summary>策略版本</summary>
+          <p id="version-detail" class="code"></p>
+          <p id="run-id" class="code" hidden></p>
+        </details>
+        <div class="run-panel">
+          <div class="metric-row"><span>购买意向 <strong>1–7 分</strong></span><span>合成样本 <strong>48</strong></span></div>
+          <p id="preflight" class="run-message" hidden></p>
+          <p id="run" class="run-message" hidden></p>
+          <div class="actions">
+            <button class="primary" id="confirm" hidden>确认策略版本</button>
+            <button class="primary" id="validate" hidden>执行研究预检</button>
+            <button class="primary" id="start" hidden>开始数字人群模拟</button>
+            <button id="check" hidden>刷新模拟进度</button>
+          </div>
+        </div>
+        <p id="experiment-status" role="status" aria-live="polite"></p>
+      </section>
+      <section class="glass feedback" id="feedback" aria-labelledby="feedback-title" hidden>
+        <h2 id="feedback-title">数字人群反馈</h2>
+        <div class="feedback-main">
+          <strong id="delta" class="delta" hidden></strong>
+          <p id="comparison"></p>
+        </div>
+        <p id="limits" class="limits"></p>
+        <h3>反思与修订</h3>
+        <p id="reflection"></p>
+      </section>
+    </div>
+  </div>
+</main>
+</body>
+</html>

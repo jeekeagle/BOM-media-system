@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fa">
+  <meta name="description" content="输入教学主题与设计，生成可预览、演示和下载的 HTML 教学介质。">
+  <title>介质生成实验台｜营小理</title>
+  <link rel="stylesheet" href="./media-lab.css?v=3">
+  <script src="./media-lab.js?v=3" defer></script>
+</head>
+<body>
+  <header class="lab-header">
+    <a class="brand" href="/" aria-label="返回营小理首页"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>营小理</a>
+    <div class="header-context"><span class="context-dot"></span>教学介质生成实验台</div>
+    <a class="back-link" href="/">返回产品首页 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="lab-shell">
+    <section class="lab-heading" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">让教学设计，<em>变成可体验的介质。</em></h1>
+        <p class="heading-copy">输入备课主题与设计，生成贯穿课堂的 HTML 教学材料。每件都可现场演示，也可独立下载。</p>
+      </div>
+      <ol class="stage-track" aria-label="介质覆盖教学阶段">
+        <li><span>01</span>准备</li><li><span>02</span>实践</li><li><span>03</span>测试</li><li><span>04</span>复盘</li>
+      </ol>
+    </section>
+
+    <section class="studio" aria-label="介质生成和预览">
+      <aside class="brief-panel">
+        <div class="panel-heading"><span class="step-number">01</span><div><h2>备课输入</h2><p>给智能体一个教学起点</p></div></div>
+        <form id="media-lab-form">
+          <label for="media-topic">备课主题</label>
+          <input id="media-topic" name="topic" maxlength="120" required value="新品套餐定价与客户价值判断">
+
+          <label for="media-goal">教学目标</label>
+          <textarea id="media-goal" name="goal" rows="3" maxlength="240" minlength="8" required>学生能够结合细分客户证据解释定价取舍，并设计控制变量的复测方案。</textarea>
+
+          <label for="media-design">教学设计与理论线索</label>
+          <textarea id="media-design" name="design" rows="7" maxlength="1600" required>学生先判断基础版与支持版的定价方案，再观察不同客户群体的选择。结合感知价值与价格敏感度解释差异，最后固定价格、改变服务权益，提出可验证的复测设计。</textarea>
+
+          <div class="form-foot"><span>生成后可预览、全屏演示或下载 HTML</span><span id="input-count">0 / 1600</span></div>
+          <button class="generate-button" id="media-generate" type="submit"><span class="button-label">生成整套教学介质</span><span aria-hidden="true">→</span></button>
+        </form>
+        <p class="status-line" id="media-lab-status" role="status" aria-live="polite">填写备课内容，开始构建一套课堂体验。</p>
+      </aside>
+
+      <section class="output-panel" aria-label="介质作品预览">
+        <header class="output-toolbar">
+          <div class="output-heading"><span class="step-number">02</span><div><h2>介质作品</h2><p id="output-subtitle">你的课堂材料将在这里呈现</p></div></div>
+          <div class="toolbar-actions" id="toolbar-actions" hidden>
+            <button class="quiet-button" id="present-media" type="button" title="全屏演示">全屏演示 <span aria-hidden="true">⤢</span></button>
+            <button class="quiet-button" id="download-media" type="button">下载 HTML <span aria-hidden="true">↓</span></button>
+          </div>
+        </header>
+
+        <div class="workbench">
+          <nav class="media-rail" id="media-rail" aria-label="生成的教学介质">
+            <div class="rail-empty">生成后<br>在此切换介质</div>
+          </nav>
+          <div class="preview-area">
+            <div class="preview-caption"><span id="preview-name">等待生成</span><span id="preview-stage">HTML 预览</span></div>
+            <div class="paper-frame" id="paper-frame">
+              <div class="empty-preview">
+                <div class="empty-sigil" aria-hidden="true"><span></span><span></span><span></span></div>
+                <p>一套教学介质，从这里开始</p>
+                <span>填写备课信息，生成可展示的课堂材料</span>
+              </div>
+              <iframe id="media-preview" title="教学介质 HTML 预览" sandbox="" hidden></iframe>
+            </div>
+            <footer class="preview-footer"><span id="source-label">内容来源将在生成后标注</span><span id="media-counter">— / —</span></footer>
+          </div>
+        </div>
+      </section>
+    </section>
+    <p class="privacy-note">本次公开体验使用临时生成空间；教学输入不会被写入正式课堂数据库。</p>
+  </main>
+
+  <dialog id="presentation-dialog" class="presentation-dialog" aria-label="教学介质全屏演示">
+    <div class="presentation-bar"><span id="presentation-title">教学介质</span><button id="close-presentation" type="button" aria-label="退出全屏演示">退出演示 ×</button></div>
+    <iframe id="presentation-frame" title="全屏教学介质" sandbox=""></iframe>
+  </dialog>
+</body>
+</html>

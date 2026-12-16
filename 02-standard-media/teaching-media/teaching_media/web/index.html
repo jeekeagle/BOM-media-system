@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta id="theme-color" name="theme-color" content="#EEF3F8">
+  <title>教学介质中心 · 营小理</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/workspace.css">
+  <script type="module" src="/assets/workspace.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">跳到工作区</a>
+  <aside class="rail">
+    <header class="brand">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="m14 3 10 5.5L14 14 4 8.5 14 3Zm10 11L14 19.5 4 14m20 5.5L14 25 4 19.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <div><strong>营小理</strong><span>教学介质中心</span></div>
+    </header>
+    <nav aria-label="工作台步骤">
+      <button type="button" data-step="design" aria-current="step"><span class="step-index" aria-hidden="true">01</span><span>备课与生成</span></button>
+      <button type="button" data-step="media" disabled><span class="step-index" aria-hidden="true">02</span><span>审阅与放置</span></button>
+      <button type="button" data-step="rehearsal" disabled><span class="step-index" aria-hidden="true">03</span><span>发布与预演</span></button>
+    </nav>
+    <div class="rail-tools">
+      <a href="/docs" class="api-link" aria-label="平台 API"><span class="api-label">平台 API</span><span aria-hidden="true">↗</span></a>
+    </div>
+  </aside>
+  <main id="workspace" tabindex="-1">
+    <p id="notice" role="status" aria-live="polite" hidden></p>
+    <section id="design" aria-labelledby="design-title">
+      <header class="heading">
+        <h1 id="design-title" tabindex="-1">备课与生成</h1>
+        <div class="toolbar">
+          <button type="button" class="text-button" id="new-lesson">新建空白</button>
+          <button type="button" class="secondary" id="load-example">载入样课</button>
+          <button class="primary" type="submit" form="lesson-form"><span>一键生成课前介质</span><span class="action-arrow" aria-hidden="true">→</span></button>
+        </div>
+      </header>
+      <form id="lesson-form" class="design-grid">
+        <section class="panel goals-panel" aria-labelledby="goals-title">
+          <div class="section-bar"><h2 id="goals-title">课程与学习目标</h2><button type="button" class="text-button" id="add-goal">＋ 添加目标</button></div>
+          <label>实验名称 <input id="lesson-title" required maxlength="240"></label>
+          <div id="goals"></div>
+        </section>
+        <section class="panel sources-panel" aria-labelledby="sources-title">
+          <div class="section-bar"><h2 id="sources-title">学生可见资料</h2><button type="button" class="text-button" id="add-source">＋ 添加资料</button></div>
+          <p class="muted source-note">关联到节点的摘录会进入学生可见介质。</p>
+          <div id="sources"></div>
+        </section>
+        <section class="panel nodes-panel" aria-labelledby="nodes-title">
+          <div class="section-bar"><h2 id="nodes-title">虚拟实验流程</h2><button type="button" class="text-button" id="add-node">＋ 添加节点</button></div>
+          <div id="nodes"></div>
+        </section>
+      </form>
+    </section>
+    <section id="media" aria-labelledby="media-title" hidden>
+      <header class="heading">
+        <div><h1 id="media-title" tabindex="-1">介质审阅与放置</h1><p id="candidate-summary"></p></div>
+        <div class="toolbar"><span id="placement-count" aria-live="polite"></span><button type="button" class="primary" id="publish"><span>发布并进入预演</span><span class="action-arrow" aria-hidden="true">→</span></button></div>
+      </header>
+      <div class="review-grid">
+        <div id="candidates" aria-label="候选介质"></div>
+        <section class="panel preview" aria-labelledby="preview-title">
+          <div class="section-bar"><h2 id="preview-title" tabindex="-1">HTML 预览</h2><div class="toolbar"><button type="button" class="secondary" id="edit-media">编辑内容</button><button type="button" class="secondary" id="regenerate-media">重新生成</button></div></div>
+          <iframe id="draft-preview" title="候选介质 HTML 预览" sandbox></iframe>
+          <button type="button" class="text-button" id="return-candidate">↑ 返回候选介质</button>
+        </section>
+      </div>
+    </section>
+    <section id="rehearsal" aria-labelledby="rehearsal-title" hidden>
+      <header class="heading">
+        <div><h1 id="rehearsal-title" tabindex="-1">发布预演</h1><p id="release-summary"></p></div>
+      </header>
+      <div class="rehearsal-grid">
+        <div class="panel">
+          <h2>已发布介质</h2>
+          <label>实验节点 <select id="published-node"></select></label>
+          <div id="published-list"></div>
+          <iframe id="published-preview" title="发布介质 HTML 预览" sandbox hidden></iframe>
+        </div>
+        <div class="panel">
+          <h2>模拟作答与过程介质</h2>
+          <div id="test-controls">
+            <label>测试节点 <select id="test-node"></select></label>
+            <p id="test-policy" class="muted"></p>
+            <button type="button" class="secondary" id="start-attempt">创建模拟作答</button>
+            <form id="simulate" hidden>
+              <label>宿主证据信号 <select id="signal">
+                <option value="">无明确信号</option>
+                <option value="missing_evidence">缺少支持判断的证据</option>
+                <option value="mixed_variables">同时改变多个对照条件</option>
+                <option value="missing_rationale">缺少判断理由</option>
+              </select></label>
+              <button type="button" class="secondary" id="request-help">模拟学生求助</button>
+              <label>学生作答 <textarea id="answer" maxlength="3000" rows="3" required></textarea></label>
+              <button class="primary" type="submit" id="submit-answer">提交并锁定</button>
+            </form>
+            <div class="test-actions">
+              <button type="button" class="secondary" id="close-test">结束本场测试</button>
+              <button type="button" class="text-button" id="refresh-feedback">刷新测试状态</button>
+            </div>
+          </div>
+          <p id="decision" aria-live="polite" hidden></p>
+          <iframe id="process-preview" title="过程介质 HTML 预览" sandbox hidden></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="edit-form">
+      <h2 id="editor-title">编辑候选介质</h2>
+      <label>标题 <input id="edit-title" required maxlength="240"></label>
+      <div id="edit-paragraphs"></div>
+      <button type="button" id="add-paragraph" class="text-button">＋ 添加段落</button>
+      <div class="actions">
+        <button type="button" id="cancel-edit" class="secondary">取消</button>
+        <button class="primary" type="submit">保存为新版本</button>
+      </div>
+      <p id="edit-error" role="alert" hidden></p>
+    </form>
+  </dialog>
+  <dialog id="comparison" aria-labelledby="comparison-title">
+    <h2 id="comparison-title">对照原介质和新版本</h2>
+    <p id="comparison-impact" class="muted" hidden>采用后保留原放置设置，不改动已发布版本。</p>
+    <p id="comparison-status" role="status" aria-live="polite" hidden></p>
+    <div id="comparison-versions" class="comparison-grid" hidden>
+      <section><h3 id="comparison-original-title"></h3><iframe id="comparison-original" title="原介质 HTML 预览" sandbox></iframe></section>
+      <section><h3>新版本 · 模型生成</h3><iframe id="comparison-new" title="新版本 HTML 预览" sandbox></iframe></section>
+    </div>
+    <div class="actions">
+      <button type="button" id="discard-regeneration" class="secondary" autofocus>保留原版</button>
+      <button type="button" id="accept-regeneration" class="primary" disabled>采用新版本</button>
+    </div>
+  </dialog>
+  <noscript>请启用 JavaScript 以使用教学介质工作台。</noscript>
+</body>
+</html>

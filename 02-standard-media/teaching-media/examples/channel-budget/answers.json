@@ -1,0 +1,37 @@
+[
+  {
+    "id": "raw-count",
+    "node_id": "allocation-check",
+    "signal": "missing_evidence",
+    "answer": "内容渠道线索多，所以给内容4万元、搜索2万元。下一轮比较两组的合格线索数。",
+    "expectation": "引导按合格线索与花费比较，指出总线索多不足以支持同等预算下的质量判断；认可总预算合规。"
+  },
+  {
+    "id": "combined-changes",
+    "node_id": "allocation-check",
+    "signal": "mixed_variables",
+    "answer": "搜索2万元出40条合格线索，下一轮给搜索4万元、内容2万元。搜索组同时更换广告素材并扩大新地区，只要合格线索更多就说明增加了搜索预算有效。",
+    "expectation": "明确预算、素材和投放地区同时变了。建议固定其他条件并设立对照，再看可衡量的结果；不把历史归因当增量。"
+  },
+  {
+    "id": "assumption",
+    "node_id": "allocation-check",
+    "signal": "missing_rationale",
+    "answer": "搜索每条合格线索平均500元，内容625元。我考虑搜索5万元、内容1万元；新一轮保持资格审核不变。",
+    "expectation": "识别计算和预算约束已满足，追问为何要大幅加投以及扩量后的边际成本如何验证，不把平均成本当作预测。"
+  },
+  {
+    "id": "qualified-design",
+    "node_id": "allocation-check",
+    "signal": null,
+    "answer": "给搜索3.5万元、内容2.5万元。历史平均分别是500元和625元，但不代表增量。保留部分可比较区域作对照，资格口径、素材和观察期统一，比较每增加一万元带来的去重合格线索。",
+    "expectation": "认可该方案已经提出口径、固定项与对照；可以追问区域如何配对或跨组接触如何记录，不凭空判错。"
+  },
+  {
+    "id": "event-transfer",
+    "node_id": "event-email-transfer",
+    "signal": "missing_rationale",
+    "answer": "展会每次合格咨询平均500元，邮件400元。在4万元里分给展会1.5万元、邮件2.5万元。给一部分合格名单暂停邮件，记录两组去重的合格咨询。",
+    "expectation": "围绕名单规模、重叠触达与对照组分配提出复盘问题，不混入搜索与内容数据。测评过程中无个性提示，场次结束前无法访问复盘。"
+  }
+]

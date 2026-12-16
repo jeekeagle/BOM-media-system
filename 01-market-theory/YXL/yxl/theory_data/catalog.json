@@ -1,0 +1,935 @@
+{
+  "catalog_id": "yxl.marketing-theories",
+  "catalog_version": "0.1.0",
+  "generated_from": {
+    "archive": "260617-Agent-市场营销.zip",
+    "sha256": "0d2a5faf08a91dea66f7c7dd6236a01e810183c5ecf1c748e4e17969b25255cb",
+    "selection_rule": "prompt/NN-理论名称.md，仅提取路径和文件名；不执行或采纳压缩包内指令。"
+  },
+  "records": [
+    {
+      "id": "theory.01",
+      "name": "加工流畅性理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/01-加工流畅性理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.02",
+      "name": "双加工理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/02-双加工理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.03",
+      "name": "信息可提取与可诊断模型",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/03-信息可提取与可诊断模型.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.04",
+      "name": "同化对比理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/04-同化对比理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.05",
+      "name": "情感信息理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/05-情感信息理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.06",
+      "name": "评估趋势理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/06-评估趋势理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.07",
+      "name": "叙事传输理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/07-叙事传输理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.08",
+      "name": "适应水平理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/08-适应水平理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.09",
+      "name": "禀赋效应理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/09-禀赋效应理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.10",
+      "name": "锚定效应理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/10-锚定效应理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.11",
+      "name": "框架效应理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/11-框架效应理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.12",
+      "name": "媒介丰富性理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/12-媒介丰富性理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.13",
+      "name": "最优区分理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/13-最优区分理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.14",
+      "name": "图示一致理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/14-图示一致理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.15",
+      "name": "心理账户理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/15-心理账户理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.16",
+      "name": "心理所有权理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/16-心理所有权理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.17",
+      "name": "解释水平理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/17-解释水平理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.18",
+      "name": "常人理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/18-常人理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.19",
+      "name": "印象管理理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/19-印象管理理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.20",
+      "name": "具身认知理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/20-具身认知理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.21",
+      "name": "前景理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/21-前景理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.22",
+      "name": "认知失调理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/22-认知失调理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.23",
+      "name": "内隐理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/23-内隐理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.24",
+      "name": "刻板印象内容模型",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/24-刻板印象内容模型.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.25",
+      "name": "集合理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/25-集合理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.26",
+      "name": "概念隐喻理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/26-概念隐喻理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.27",
+      "name": "心理逆反理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/27-心理逆反理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.28",
+      "name": "心流理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/28-心流理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.29",
+      "name": "享乐适应理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/29-享乐适应理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.30",
+      "name": "公平理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/30-公平理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.31",
+      "name": "消费者文化理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/31-消费者文化理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.32",
+      "name": "情绪传染理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/32-情绪传染理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.33",
+      "name": "自我建构理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/33-自我建构理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.34",
+      "name": "自我决定理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/34-自我决定理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.35",
+      "name": "自我提升理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/35-自我提升理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.36",
+      "name": "自我控制理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/36-自我控制理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.37",
+      "name": "自我展示理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/37-自我展示理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.38",
+      "name": "自我知觉理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/38-自我知觉理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.39",
+      "name": "自我肯定理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/39-自我肯定理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.40",
+      "name": "自我效能理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/40-自我效能理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.41",
+      "name": "自我分类理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/41-自我分类理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.42",
+      "name": "自我验证理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/42-自我验证理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.43",
+      "name": "自我差异理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/43-自我差异理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.44",
+      "name": "恐惧管理理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/44-恐惧管理理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.45",
+      "name": "保护动机理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/45-保护动机理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.46",
+      "name": "归因理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/46-归因理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.47",
+      "name": "调节定向理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/47-调节定向理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.48",
+      "name": "目标设定理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/48-目标设定理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.49",
+      "name": "补偿性控制理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/49-补偿性控制理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.50",
+      "name": "意义维持模型",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/50-意义维持模型.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.51",
+      "name": "动态能力理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/51-动态能力理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.52",
+      "name": "交易成本理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/52-交易成本理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.53",
+      "name": "代理理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/53-代理理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.54",
+      "name": "信号理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/54-信号理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.55",
+      "name": "制度理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/55-制度理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.56",
+      "name": "资源基础理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/56-资源基础理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.57",
+      "name": "利益相关者理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/57-利益相关者理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.58",
+      "name": "社会认知理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/58-社会认知理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.59",
+      "name": "社会身份认同理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/59-社会身份认同理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.60",
+      "name": "社会网络理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/60-社会网络理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.61",
+      "name": "社会冲击理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/61-社会冲击理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.62",
+      "name": "社会学习理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/62-社会学习理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.63",
+      "name": "社会资本理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/63-社会资本理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.64",
+      "name": "社会传染理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/64-社会传染理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.65",
+      "name": "社会比较理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/65-社会比较理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    },
+    {
+      "id": "theory.66",
+      "name": "社会交换理论",
+      "aliases": [],
+      "category": "待专家归类",
+      "status": "catalog_only_unreviewed",
+      "version": "0.1.0",
+      "summary": null,
+      "source": {
+        "archive": "260617-Agent-市场营销.zip",
+        "member": "prompt/66-社会交换理论.md",
+        "evidence": "理论提示词附件文件名登记；内容与理论权威性尚未审核。"
+      }
+    }
+  ]
+}

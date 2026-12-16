@@ -1,0 +1,34 @@
+.population-shell { max-width: 1150px; margin: 0 auto; padding: 24px; }
+.population-shell nav, .population-shell header { display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; }
+.population-shell nav { justify-content: space-between; border-bottom: 1px solid #dce5e6; padding-bottom: 14px; }
+.population-shell nav a { color: #146b5b; }
+.population-shell header { padding: 24px 0; }
+.population-shell h1 { font-size: 32px; letter-spacing: 0; margin: 0; }
+.population-shell h2 { font-size: 19px; letter-spacing: 0; margin: 0 0 14px; }
+.population-shell header span { color: #536467; }
+.population-layout { display: grid; grid-template-columns: minmax(230px, 350px) minmax(0, 1fr); gap: 36px; align-items: start; }
+.population-layout > section { min-width: 0; border-top: 2px solid #347967; padding-top: 14px; }
+.population-shell form, .population-shell fieldset { display: grid; gap: 12px; margin: 0; min-width: 0; }
+.population-shell fieldset { padding: 0; border: 0; }
+.population-shell [hidden] { display: none; }
+.population-shell label { display: grid; gap: 4px; font-size: 14px; }
+.population-shell .settings-input { min-width: 0; margin: 0; }
+.number-fields, .lookup-row { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lookup-row { grid-template-columns: minmax(0, 1fr) auto; }
+.population-shell button { justify-self: start; white-space: nowrap; }
+#population-status { margin: 16px 0; }
+#population-result, #study-result { overflow-wrap: anywhere; }
+#population-result h3 { margin: 16px 0 6px; }
+#population-result table { border-collapse: collapse; width: 100%; }
+#population-result th, #population-result td { padding: 9px 5px; text-align: left; border-bottom: 1px solid #dce5e6; }
+#population-result progress { width: 65%; accent-color: #207660; }
+#population-result pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+#population-result details { padding: 8px 0; }
+#study-section { margin-top: 24px; border-top: 1px solid #dce5e6; padding-top: 16px; }
+#study-status { margin: 12px 0; }
+#study-result pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.study-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 680px) {
+  .population-shell { padding: 16px; }
+  .population-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
